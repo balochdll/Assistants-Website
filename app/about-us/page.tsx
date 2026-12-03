@@ -25,7 +25,7 @@ const ld = {
   "@type": "AboutPage",
   url: `${SITE_URL}/about-us/`,
   about: { "@id": `${SITE_URL}/#org` },
-  mainEntity: { "@type": "Person", name: business.founder, image: `${SITE_URL}/aman-ullah-baloch.png`, jobTitle: "Founder and CEO", worksFor: { "@id": `${SITE_URL}/#org` } },
+  mainEntity: { "@type": "Person", name: business.founder, image: `${SITE_URL}/aman-ullah-baloch.webp`, jobTitle: "Founder and CEO", worksFor: { "@id": `${SITE_URL}/#org` } },
 };
 
 export default function About() {
@@ -41,7 +41,7 @@ export default function About() {
       </section>
       <section className="sec" style={{ paddingTop: 0 }} aria-labelledby="founder-h">
         <div className="wrap founder">
-          <Image className="founder-photo" src="/aman-ullah-baloch.png" alt="Aman Ullah Baloch, founder of Keach Assistants" width={417} height={417} />
+          <Image className="founder-photo" src="/aman-ullah-baloch.webp" alt="Aman Ullah Baloch, founder of Keach Assistants" width={500} height={626} />
           <div>
             <h2 id="founder-h" style={{ fontSize: 32 }}>{business.founder}</h2>
             <p className="role">Founder and CEO</p>

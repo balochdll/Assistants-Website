@@ -190,7 +190,7 @@ export default function Home() {
         <div className="wrap">
           <div className="sec-head"><h2 id="who-h">A Houston company you can call</h2></div>
           <div className="founder">
-            <Image className="founder-photo" src="/aman-ullah-baloch.png" alt="Aman Ullah Baloch, founder of Keach Assistants" width={417} height={417} />
+            <Image className="founder-photo" src="/aman-ullah-baloch.webp" alt="Aman Ullah Baloch, founder of Keach Assistants" width={500} height={626} />
             <div>
               <h3>{business.founder}</h3>
               <p className="role">Founder and CEO</p>
