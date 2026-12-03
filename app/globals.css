@@ -316,6 +316,7 @@ section { scroll-margin-top: 90px; }
 .founder { display: grid; grid-template-columns: 300px 1fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
 .photo-ph { aspect-ratio: 4 / 5; border-radius: 14px; display: grid; place-items: center; text-align: center; padding: 20px;
   background: repeating-linear-gradient(-45deg, #fff6d6 0 12px, #fff0bf 12px 24px); border: 2px dashed #b88a00; color: #5c4500; font-weight: 700; }
+.founder-photo { width: 100%; max-width: 260px; height: auto; border-radius: 50%; }
 .founder h3 { font-size: 26px; }
 .founder .role { color: var(--ink-2); margin-top: 4px; }
 .founder p.story { margin-top: 18px; font-size: 19px; }

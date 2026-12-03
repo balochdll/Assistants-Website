@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import HeroForm from "@/components/HeroForm";
 import Icon from "@/components/Icon";
@@ -189,13 +190,11 @@ export default function Home() {
         <div className="wrap">
           <div className="sec-head"><h2 id="who-h">A Houston company you can call</h2></div>
           <div className="founder">
-            {/* shortcut: placeholder until the owner supplies the founder photo */}
-            <div className="photo-ph" role="img" aria-label="Placeholder: founder photo">PLACEHOLDER<br />Founder photo:<br />{business.founder}</div>
+            <Image className="founder-photo" src="/aman-ullah-baloch.png" alt="Aman Ullah Baloch, founder of Keach Assistants" width={417} height={417} />
             <div>
               <h3>{business.founder}</h3>
               <p className="role">Founder and CEO</p>
-              <p className="story">Our team started working together as freelancers around 2020 and launched Keach Assistants in Houston in 2023.</p>
-              <div className="ph-stack"><span className="ph">NEED: two or three sentences from Aman in his own words</span></div>
+              <p className="story">Aman moved to Houston from New York in 2015 and studied business marketing at the University of Houston-Downtown. Our team started working together as freelancers around 2020 and launched Keach Assistants in Houston in 2023.</p>
               <div className="reviews" aria-label="Review profiles">
                 <span>See what clients say on</span>
                 {business.reviews.map((r) => <a key={r.name} href={r.href}>{r.name}</a>)}

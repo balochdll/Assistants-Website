@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FinalCta from "@/components/FinalCta";
@@ -24,7 +25,7 @@ const ld = {
   "@type": "AboutPage",
   url: `${SITE_URL}/about-us/`,
   about: { "@id": `${SITE_URL}/#org` },
-  mainEntity: { "@type": "Person", name: business.founder, jobTitle: "Founder and CEO", worksFor: { "@id": `${SITE_URL}/#org` } },
+  mainEntity: { "@type": "Person", name: business.founder, image: `${SITE_URL}/aman-ullah-baloch.png`, jobTitle: "Founder and CEO", worksFor: { "@id": `${SITE_URL}/#org` } },
 };
 
 export default function About() {
@@ -40,12 +41,11 @@ export default function About() {
       </section>
       <section className="sec" style={{ paddingTop: 0 }} aria-labelledby="founder-h">
         <div className="wrap founder">
-          {/* shortcut: placeholder until the owner supplies the founder photo */}
-          <div className="photo-ph" role="img" aria-label="Placeholder: founder photo">PLACEHOLDER<br />Founder photo:<br />{business.founder}</div>
+          <Image className="founder-photo" src="/aman-ullah-baloch.png" alt="Aman Ullah Baloch, founder of Keach Assistants" width={417} height={417} />
           <div>
             <h2 id="founder-h" style={{ fontSize: 32 }}>{business.founder}</h2>
             <p className="role">Founder and CEO</p>
-            <div className="ph-stack"><span className="ph">NEED: Aman&apos;s story in his own words (why he started Keach, what he checks personally)</span></div>
+            <p className="story">Aman has a master&apos;s degree in business marketing from the University of Houston-Downtown. He moved to Houston from New York in 2015 and began researching the idea for Keach while still in college. The team worked together as freelancers from around 2020, and he launched Keach Assistants in 2023.</p>
           </div>
         </div>
       </section>
