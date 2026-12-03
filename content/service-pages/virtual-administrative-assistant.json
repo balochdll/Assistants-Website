@@ -1,0 +1,62 @@
+{
+  "path": "/virtual-administrative-assistant/",
+  "title": "Virtual Administrative Assistant",
+  "description": "Hire a virtual administrative assistant for email, calendar, data entry and CRM upkeep. Background-checked, trained VAs from $6.99/hr. Month-to-month.",
+  "h1": "Virtual Administrative Assistant",
+  "lede": "An admin VA handles the daily load of email, scheduling, documents and data so you can spend your time on the business. Your VA works your US business hours, full-time or part-time.",
+  "group": "business",
+  "role": "admin",
+  "tasks": [
+    "Email management",
+    "Calendar management",
+    "Data entry and reporting",
+    "Document preparation",
+    "File organization",
+    "CRM and database upkeep",
+    "Travel planning",
+    "Customer follow-ups"
+  ],
+  "sections": [
+    {
+      "h2": "What an admin VA does",
+      "list": [
+        "Email and calendar management",
+        "Data entry and reporting",
+        "Document preparation and file organization",
+        "CRM and database management",
+        "Travel planning and scheduling",
+        "Customer communication and follow-ups"
+      ]
+    },
+    {
+      "h2": "Tools",
+      "paras": [
+        "Your VA works in the tools you already use, such as Google Workspace, Microsoft Office, your CRM and project management software."
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Small business owners, entrepreneurs juggling projects, managers who want to focus on strategy, and remote-first companies. For senior-level support, see our virtual executive assistant."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does a virtual administrative assistant do?",
+      "a": "Scheduling, email handling, data entry, reporting, document prep, travel planning and general office support, all done remotely."
+    },
+    {
+      "q": "Can I choose the tasks my admin VA does?",
+      "a": "Yes. You decide what to hand over, and your account manager helps you set priorities."
+    },
+    {
+      "q": "How is an admin VA different from an executive assistant?",
+      "a": "Admin VAs cover routine office work. An executive assistant supports a leader directly, with meeting prep, communication and coordination."
+    },
+    {
+      "q": "Can I hire an admin VA for a short project?",
+      "a": "Contracts are month-to-month with one month's notice, so you can use a VA for a project and stop when it is done."
+    }
+  ]
+}

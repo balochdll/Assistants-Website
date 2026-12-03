@@ -1,0 +1,57 @@
+{
+  "path": "/poshmark-virtual-assistant-services/",
+  "title": "Poshmark Virtual Assistant Services",
+  "description": "Hire a Poshmark virtual assistant for listings, daily closet sharing, offers, messages and shipping. Trained VAs from $6.99/hr, with a 3-day trial.",
+  "h1": "Poshmark Virtual Assistant Services",
+  "lede": "A dedicated, trained ecommerce VA keeps your Poshmark closet active: creating listings, sharing daily, answering buyers and handling offers. You get your time back for sourcing.",
+  "group": "reseller",
+  "role": "ecommerce",
+  "tasks": [
+    "Create listings from your photos",
+    "Write keyword-friendly descriptions",
+    "Share your closet daily",
+    "Follow and engage with users",
+    "Handle offers",
+    "Reply to messages and comments",
+    "Track inventory",
+    "Shipping labels and order follow-up"
+  ],
+  "sections": [
+    {
+      "h2": "What your Poshmark VA does",
+      "list": [
+        "Listings: titles, descriptions, pricing and tags from your product images and details.",
+        "Descriptions: keyword-friendly text that helps buyers find the item.",
+        "Sharing: share your closet daily and follow and engage with users.",
+        "Offers and messages: reply to inquiries, send offers to likers and negotiate within your guidelines.",
+        "Pricing research: look at comparable listings to keep prices competitive.",
+        "Inventory: track items and update them as they sell.",
+        "Shipping: generate shipping labels and track orders."
+      ]
+    },
+    {
+      "h2": "Fashion resellers and boutiques",
+      "paras": [
+        "Poshmark rewards sellers who show up every day. That daily routine is easy to hand to a VA who does it consistently, while you find the next batch of stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Poshmark VA create listings from scratch?",
+      "a": "Yes. Send your photos and item details and they write the complete listing: title, description, price and tags."
+    },
+    {
+      "q": "Will the VA handle customer messages and offers?",
+      "a": "Yes. They respond to inquiries, send offers to likers and negotiate prices following the guidelines you set."
+    },
+    {
+      "q": "Can one VA manage more than one closet?",
+      "a": "Ask us on the call. Tell us how many closets you run and how many hours you need, and your account manager will tell you what is realistic."
+    },
+    {
+      "q": "Do I have to give my Poshmark login to the VA?",
+      "a": "That depends on the platform and on you. Ask your account manager about the setup options when you book the call. Sharing your main login is only ever your choice."
+    }
+  ]
+}

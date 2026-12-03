@@ -1,0 +1,61 @@
+{
+  "path": "/cold-calling-virtual-assistant/",
+  "title": "Cold Calling Virtual Assistant",
+  "description": "Hire a cold calling virtual assistant for outbound calls, lead qualification and appointment setting. Trained sales-call VAs from $6.99/hr, month-to-month.",
+  "h1": "Cold Calling Virtual Assistant",
+  "lede": "A cold calling VA makes your outbound calls, qualifies the people who pick up and books appointments for your sales team. Your VA is trained for sales calls and works your US business hours.",
+  "group": "business",
+  "role": "sales",
+  "tasks": [
+    "Outbound calls",
+    "Lead qualification",
+    "Appointment setting",
+    "Call list management",
+    "Follow-up calls",
+    "FSBO and expired listing calls",
+    "B2B decision-maker outreach",
+    "Call reporting"
+  ],
+  "sections": [
+    {
+      "h2": "What a cold calling VA does",
+      "list": [
+        "Calls your lead lists and qualifies interest",
+        "Books appointments for you or your team",
+        "Manages call lists and schedules follow-up calls",
+        "Works from your script, or helps you write and refine one",
+        "Reports on call volume, connections and appointments booked"
+      ]
+    },
+    {
+      "h2": "Real estate and B2B calling",
+      "paras": [
+        "Real estate teams use callers for FSBO, expired listing and seller or buyer lead calls. B2B teams use them to reach owners and decision-makers and hand warm leads to sales."
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Businesses that have a list and an offer but not the hours to dial. Start part-time and scale up as results come in. You are responsible for following the calling and contact rules that apply to your outreach."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do cold calling VAs follow a script?",
+      "a": "They work from your script and talk points. We can help you write or tighten one, and your VA reports what they hear on calls."
+    },
+    {
+      "q": "Can I hire a cold caller part-time?",
+      "a": "Yes. Part-time starts at 20 hours a week, with the rate quoted on your call."
+    },
+    {
+      "q": "What can I see about my VA's calls?",
+      "a": "You get a weekly report of your VA's work. Ask your account manager which call measures, such as volume and appointments booked, you want in it."
+    },
+    {
+      "q": "Which industries do your callers work with?",
+      "a": "Real estate and B2B services are the most common. Tell us your industry on the call so we can match a VA."
+    }
+  ]
+}

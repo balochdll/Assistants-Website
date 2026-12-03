@@ -1,0 +1,57 @@
+{
+  "path": "/ebay-virtual-assistant-services/",
+  "title": "eBay Virtual Assistant Services",
+  "description": "Hire an eBay virtual assistant to write listings, clear your backlog, manage inventory, orders and buyer messages. Trained VAs from $6.99/hr, 3-day trial.",
+  "h1": "eBay Virtual Assistant Services",
+  "lede": "A dedicated, trained ecommerce VA creates your eBay listings, clears the backlog and handles orders and buyer messages. You spend your time sourcing, not typing.",
+  "group": "reseller",
+  "role": "ecommerce",
+  "tasks": [
+    "Create and optimize listings",
+    "Clear listing backlogs",
+    "Crosslist to other platforms",
+    "Inventory tracking",
+    "Order processing and shipping",
+    "Buyer messages",
+    "Returns and refunds",
+    "Feedback management"
+  ],
+  "sections": [
+    {
+      "h2": "What your eBay VA does",
+      "list": [
+        "Listing creation and optimization, including a backlog of items waiting to go live.",
+        "Cross-platform listing, so your stock appears on more than one marketplace.",
+        "Listing organization and inventory tracking.",
+        "Order processing, from confirmation to shipping and tracking.",
+        "Customer service: buyer questions and issues.",
+        "Returns and refunds handling.",
+        "Feedback management: watch feedback and respond to buyer reviews."
+      ]
+    },
+    {
+      "h2": "Why sellers hand this off",
+      "paras": [
+        "Listing, messaging and shipping eat the hours you would rather spend sourcing profitable stock. A VA who does only this work, every day, clears it faster than a part-time helper."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does eBay allow virtual assistants?",
+      "a": "Yes. Sellers can use assistants for listings, customer service and order processing. Your access setup is your choice; see the login question below."
+    },
+    {
+      "q": "Can I hire someone to list items on eBay for me?",
+      "a": "Yes. Your VA can write and publish listings from your photos and item details, and work through a backlog of unlisted stock."
+    },
+    {
+      "q": "Can the VA also post my items on other marketplaces?",
+      "a": "Yes, cross-platform listing is part of what the VA can do. Tell your account manager which platforms you sell on."
+    },
+    {
+      "q": "Do I have to give my eBay login to the VA?",
+      "a": "That depends on the platform and on you. Ask your account manager about the setup options when you book the call. Sharing your main login is only ever your choice."
+    }
+  ]
+}

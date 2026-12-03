@@ -1,0 +1,69 @@
+{
+  "path": "/seo-virtual-assistant/",
+  "title": "SEO Virtual Assistant (VA SEO), from $6.99/hr",
+  "description": "Hire an SEO virtual assistant from $6.99/hr. A trained VA for keyword research, on-page SEO, technical audits and link building. Month-to-month, 3-day trial.",
+  "h1": "SEO virtual assistant (VA SEO)",
+  "lede": "Your VA SEO specialist handles keyword research, on-page work, technical fixes and link building so you can run your business. Every SEO virtual assistant is trained by Keach, works your US hours and reports to you weekly, from $6.99/hr.",
+  "group": "marketing",
+  "role": "marketing",
+  "tasks": [
+    "Keyword research and competitor analysis",
+    "On-page optimization and titles",
+    "Technical SEO audits and fixes",
+    "Link building and backlinks",
+    "Local SEO and Google Business Profile",
+    "Ecommerce SEO for product and category pages",
+    "Rank and traffic reporting"
+  ],
+  "sections": [
+    {
+      "h2": "What your SEO VA works on",
+      "paras": [
+        "Your VA follows a plan built around your business and goals. The work runs from the foundation through to reporting."
+      ],
+      "list": [
+        "SEO strategy: market and competitor analysis, keyword research",
+        "On-page and content optimization: page titles, content matched to what people search for",
+        "Technical SEO: site speed and critical errors",
+        "Off-page SEO: building backlinks from reputable sites",
+        "Local SEO: Google Business Profile and local citations",
+        "Ecommerce SEO: product pages and category structure",
+        "Audits and reporting on rankings and traffic"
+      ]
+    },
+    {
+      "h2": "Tools your SEO VA uses",
+      "paras": [
+        "Your SEO VA works in the tools you already use, such as Ahrefs, SEMrush, Moz, Google Analytics, Google Search Console and SurferSEO. If you already pay for other tools, tell your account manager before you start."
+      ]
+    },
+    {
+      "h2": "A dedicated VA, not an agency account",
+      "paras": [
+        "One person works with you every day and learns your site. You get a named account manager, a weekly report, replies within 15 minutes during working hours, and a free replacement if the fit is wrong. The plan is month-to-month."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does an SEO virtual assistant do?",
+      "a": "Keyword research, on-page optimization, link building, technical audits, local SEO and reporting. Think of a dedicated SEO specialist working remotely during your business hours."
+    },
+    {
+      "q": "Which SEO tools can my VA use?",
+      "a": "Your VA works in the SEO tools you already use, such as Ahrefs, SEMrush, Moz, Google Analytics, Google Search Console and SurferSEO. If you use something else, tell your account manager before you start."
+    },
+    {
+      "q": "How are SEO VAs vetted?",
+      "a": "Every VA is background-checked, has a college degree, and passes an English test and a role-specific skills test. Keach trains them before placement."
+    },
+    {
+      "q": "Can the VA work in my time zone?",
+      "a": "Yes. Your SEO VA works your US business hours and can join calls on Slack, Zoom or Teams."
+    },
+    {
+      "q": "Is there a long contract?",
+      "a": "No. It is month-to-month with one month's notice. If you want to try it first, a 3-day trial is available, subject to role and availability, with a small deposit that is refunded if the trial doesn't work out."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "path": "/virtual-executive-assistant/",
+  "title": "Virtual Executive Assistant",
+  "description": "Hire a virtual executive assistant to manage your inbox, calendar, travel and meeting prep. Trained and background-checked from $6.99/hr. Month-to-month.",
+  "h1": "Virtual Executive Assistant",
+  "lede": "A virtual executive assistant keeps your inbox, calendar and follow-ups under control so you can lead instead of managing details. Your EA works your US business hours and reports to a named account manager at Keach.",
+  "group": "business",
+  "role": "admin",
+  "tasks": [
+    "Inbox management",
+    "Calendar management",
+    "Travel planning",
+    "Meeting prep and follow-up",
+    "Document creation",
+    "Research and reporting",
+    "Project coordination",
+    "Stakeholder communication"
+  ],
+  "sections": [
+    {
+      "h2": "What an EA can handle",
+      "list": [
+        "Calendar and email management",
+        "Travel planning and logistics",
+        "Meeting preparation and follow-ups",
+        "Inbox and communication handling",
+        "Document creation and organization",
+        "Research and reporting",
+        "Project coordination",
+        "Client or stakeholder communication"
+      ]
+    },
+    {
+      "h2": "Signs you need one",
+      "list": [
+        "Your inbox is always full and important messages slip through",
+        "Meetings overlap or scheduling takes too long",
+        "You spend more time on admin than strategy",
+        "Follow-ups and preparation are getting missed"
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Founders, busy professionals and managers who want one dependable person handling the details. Work with an EA full-time or part-time, month-to-month."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between an EA and a virtual assistant?",
+      "a": "An EA works closely with you or your leadership team on calendar, communication and coordination. A general admin VA focuses more on routine office tasks."
+    },
+    {
+      "q": "Can an EA handle my personal tasks too?",
+      "a": "Yes, within reason. Travel planning, scheduling and errands that are admin in nature are common. Tell us what you want on the call."
+    },
+    {
+      "q": "Will my EA see my email?",
+      "a": "Only if you give access. You choose what your EA can see and can change it at any time."
+    },
+    {
+      "q": "Can I try an EA before committing?",
+      "a": "A 3-day trial is available, subject to the role and VA availability."
+    }
+  ]
+}

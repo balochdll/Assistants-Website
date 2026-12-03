@@ -1,0 +1,50 @@
+{
+  "path": "/whatnot-virtual-assistant-services/",
+  "title": "Whatnot Virtual Assistant Services",
+  "description": "Hire a Whatnot virtual assistant for listings, inventory, buyer questions and shop reporting. Trained ecommerce VAs from $6.99/hr, with a 3-day trial.",
+  "h1": "Whatnot Virtual Assistant Services",
+  "lede": "A dedicated, trained ecommerce VA manages the back-office work of your Whatnot shop: listings, inventory, customer questions and reporting. You keep your attention on sourcing and selling.",
+  "group": "reseller",
+  "role": "ecommerce",
+  "tasks": [
+    "Add and update listings",
+    "Keyword research for titles and tags",
+    "Track inventory",
+    "Answer customer questions",
+    "Handle returns and exchanges",
+    "Shop performance reports"
+  ],
+  "sections": [
+    {
+      "h2": "What your Whatnot VA does",
+      "list": [
+        "Listings: add new items, update details and keep the shop organized.",
+        "Findability: research keywords and use them in titles, tags and descriptions.",
+        "Inventory: track what you have left so popular items do not run out.",
+        "Shop appearance: keep banners and images consistent and easy to navigate.",
+        "Customer support: answer questions and handle returns or exchanges.",
+        "Reporting: review shop data to show what is working and what to improve."
+      ]
+    },
+    {
+      "h2": "Back-office, not the stream",
+      "paras": [
+        "Your VA works on the listing, inventory and messaging side of the business. Ask your account manager what else you need covered when you book the call."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does a Whatnot virtual assistant do?",
+      "a": "They help manage your Whatnot shop: finding and listing products, keeping track of inventory, answering customer questions and reporting on how the shop is doing."
+    },
+    {
+      "q": "Can a Whatnot VA keep my stock counts accurate?",
+      "a": "Yes. Tracking how many of each item you have left, and coordinating with suppliers where relevant, is part of the job."
+    },
+    {
+      "q": "Do I have to give my Whatnot login to the VA?",
+      "a": "That depends on the platform and on you. Ask your account manager about the setup options when you book the call. Sharing your main login is only ever your choice."
+    }
+  ]
+}

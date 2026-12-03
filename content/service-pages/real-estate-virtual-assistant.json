@@ -1,0 +1,61 @@
+{
+  "path": "/real-estate-virtual-assistant/",
+  "title": "Real Estate Virtual Assistant",
+  "description": "Hire a real estate virtual assistant for lead follow-up, calls, CRM updates and listing admin. Background-checked and trained VAs from $6.99/hr, month-to-month.",
+  "h1": "Real Estate Virtual Assistant",
+  "lede": "A real estate VA takes on the follow-up, scheduling and listing paperwork that eats an agent's day. You stay on showings and closings while your VA works your US business hours.",
+  "group": "business",
+  "tasks": [
+    "Lead follow-up",
+    "CRM updates",
+    "Listing management",
+    "Appointment scheduling",
+    "Paperwork and admin",
+    "Market research",
+    "Activity reports"
+  ],
+  "sections": [
+    {
+      "h2": "What a real estate VA does",
+      "list": [
+        "Identify and qualify leads",
+        "Follow up with prospects and keep call lists current",
+        "Update your CRM and keep records of every interaction",
+        "Manage property listings and edit listing photos",
+        "Schedule appointments and handle paperwork",
+        "Research market trends, property values and competitors",
+        "Report on calls and interactions"
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Agents, investors and small brokerages who want more time for clients and deals. Part-time or full-time, and you can change the workload as your pipeline changes."
+      ]
+    },
+    {
+      "h2": "Calling work",
+      "paras": [
+        "Calling is its own skill. If most of what you need is outbound calling, see our cold calling virtual assistant. You are responsible for following the calling and contact rules that apply to your own outreach."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What can a real estate VA do for an agent?",
+      "a": "Lead follow-up, calls to prospects, CRM updates, listing admin, appointment scheduling, paperwork and market research are the main tasks."
+    },
+    {
+      "q": "Can a real estate VA work with investors?",
+      "a": "Yes. Investors use VAs for lead lists, follow-up calls, record keeping and research on properties and trends."
+    },
+    {
+      "q": "Which CRM will my VA use?",
+      "a": "Your VA works in the CRM you already use. Tell us which one on your call so we can match you with a VA familiar with it."
+    },
+    {
+      "q": "Will my VA edit listing photos?",
+      "a": "Basic listing photo editing is part of listing management. For design-heavy work, tell us what you need on the call."
+    }
+  ]
+}

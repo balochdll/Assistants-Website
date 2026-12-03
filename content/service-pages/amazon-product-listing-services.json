@@ -1,0 +1,67 @@
+{
+  "path": "/amazon-product-listing-services/",
+  "title": "Amazon Product Listing Services",
+  "description": "Amazon product listing services from a trained ecommerce VA: listing creation, product descriptions, bullets, data entry and bulk uploads. From $6.99/hr.",
+  "h1": "Amazon Product Listing and Description Writing Services",
+  "lede": "A dedicated, trained ecommerce VA creates your Amazon listings and writes the titles, bullets and descriptions that go with them. They also keep listings accurate, compliant and up to date.",
+  "group": "amazon",
+  "role": "ecommerce",
+  "tasks": [
+    "Create new Amazon listings",
+    "Write product titles",
+    "Write bullet points",
+    "Write product descriptions",
+    "Enter product data",
+    "Bulk product uploads",
+    "Fix suppressed listings",
+    "Categorise and organize listings"
+  ],
+  "sections": [
+    {
+      "h2": "Listing creation and writing",
+      "list": [
+        "Titles: clear, keyword-rich titles that describe the product and help buyers find it.",
+        "Bullet points: short, readable points that highlight key features and benefits.",
+        "Descriptions: written to inform and persuade, using keywords that fit.",
+        "Attributes and specifications: product details entered accurately.",
+        "Competitor and review research to shape the wording and images."
+      ]
+    },
+    {
+      "h2": "Listing upkeep and data entry",
+      "list": [
+        "Accurate product data entry for large catalogues, including bulk uploads.",
+        "Image and video uploads that meet Amazon requirements.",
+        "Suppressed or blocked listings: investigate and work toward reactivation.",
+        "Duplicate listing prevention and quality checks.",
+        "Categorisation, variations and re-categorisation to meet style guides.",
+        "Regular updates to descriptions, titles and images as things change."
+      ]
+    },
+    {
+      "h2": "Compliance",
+      "paras": [
+        "Listings that miss Amazon rules can be suppressed. Your VA checks title length, image requirements and category rules so listings stay live."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you handle simple and complex listings?",
+      "a": "Yes. That includes single products, variations, bulk uploads and products with detailed technical specifications."
+    },
+    {
+      "q": "Can you write product descriptions for platforms other than Amazon?",
+      "a": "Ask your account manager. This page covers Amazon; if you sell on other marketplaces, we will tell you whether the VA role fits."
+    },
+    {
+      "q": "Can you fix suppressed listings?",
+      "a": "Your VA investigates why a listing was suppressed or blocked and works toward reactivation. We cannot promise Amazon will reinstate every listing."
+    },
+    {
+      "q": "Do you do bulk uploads?",
+      "a": "Yes. Bulk product uploads and large-catalogue data entry are part of the service."
+    }
+  ],
+  "amazonLogin": true
+}

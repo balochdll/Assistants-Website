@@ -1,0 +1,73 @@
+{
+  "path": "/amazon-seo-services/",
+  "title": "Amazon SEO and Listing Optimization",
+  "description": "Amazon SEO and listing optimization by a trained ecommerce VA: keywords, titles, bullets, images, A+ content and backend terms. From $6.99/hr, 3-day trial.",
+  "h1": "Amazon SEO and Listing Optimization Services",
+  "lede": "A dedicated, trained ecommerce VA researches keywords and improves every part of your Amazon listings so more shoppers find them and buy. They work in your US business hours and send you a weekly report.",
+  "group": "amazon",
+  "role": "ecommerce",
+  "tasks": [
+    "Amazon keyword research",
+    "Competitor listing analysis",
+    "Title optimization",
+    "Bullet point and description rewrites",
+    "Image and A+ content updates",
+    "Backend keyword fields",
+    "Brand Registry support",
+    "Review monitoring"
+  ],
+  "sections": [
+    {
+      "h2": "What gets optimized",
+      "list": [
+        "Keyword research for the search terms buyers use, including long-tail terms.",
+        "Product titles that fit Amazon limits and stay readable.",
+        "Bullet points that lead with the benefits that matter to buyers.",
+        "Product descriptions written to read naturally, with keywords placed sensibly.",
+        "Backend keywords: synonyms, misspellings and long-tail terms, without keyword stuffing.",
+        "Images and A+ content: image checks against Amazon guidelines and A+ content with comparison charts and brand story.",
+        "Competitor analysis: how rival listings, keywords and reviews are set up."
+      ]
+    },
+    {
+      "h2": "Around the listing",
+      "list": [
+        "Account audit: review an existing account for gaps.",
+        "Seller account setup and Brand Registry enrolment support.",
+        "Storefront updates.",
+        "Ongoing listing upkeep as the market changes.",
+        "Review monitoring and responses.",
+        "Reporting on how listings are doing."
+      ]
+    },
+    {
+      "h2": "How fast do results come?",
+      "paras": [
+        "Nobody can promise a date. It depends on your category, your competition and how your listings look now. Expect steady work and regular reports, not a one-time change."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is Amazon SEO?",
+      "a": "Optimizing product listings (titles, bullets, descriptions, images and keywords) so they rank better in Amazon search and convert more shoppers."
+    },
+    {
+      "q": "Can you optimize my existing listings?",
+      "a": "Yes. Your VA reviews what you have, then improves titles, bullets, descriptions, backend keywords and images, from small tweaks to a full rewrite."
+    },
+    {
+      "q": "How soon will I see results?",
+      "a": "It varies with your category and competition. Be wary of anyone who promises results in a few weeks. We do not guarantee rankings or sales."
+    },
+    {
+      "q": "Which tools does the VA use?",
+      "a": "Amazon research tools such as Helium 10 and Jungle Scout for keywords and competitor checks, and Feedback Five for review monitoring."
+    },
+    {
+      "q": "Can I do Amazon SEO myself?",
+      "a": "You can, but it is time-consuming. Handing it to a VA who works on listings every day frees you to run the rest of the business."
+    }
+  ],
+  "amazonLogin": true
+}

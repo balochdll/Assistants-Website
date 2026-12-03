@@ -1,0 +1,64 @@
+{
+  "path": "/hire-a-data-entry-virtual-assistant/",
+  "title": "Data Entry Virtual Assistant",
+  "description": "Hire a data entry virtual assistant for accurate records, database cleanup, CRM updates and document digitizing. Trained VAs from $6.99/hr, month-to-month.",
+  "h1": "Hire a Data Entry Virtual Assistant",
+  "lede": "A data entry VA keeps your spreadsheets, databases and records accurate so you are not typing numbers at night. Your VA works your US business hours and is trained for the job before placement.",
+  "group": "business",
+  "role": "admin",
+  "tasks": [
+    "Data entry and processing",
+    "Database cleanup",
+    "CRM data management",
+    "Sales and finance records",
+    "Product and store data",
+    "Document digitisation",
+    "Data research",
+    "Reports from your data"
+  ],
+  "sections": [
+    {
+      "h2": "What a data entry VA does",
+      "list": [
+        "Data entry and processing",
+        "Database management and cleanup",
+        "CRM data management",
+        "Sales and finance record keeping",
+        "Product listings, prices and stock records",
+        "Document organization and digitisation",
+        "Data mining and research summaries",
+        "Reports from your data"
+      ]
+    },
+    {
+      "h2": "Custom and one-time projects",
+      "paras": [
+        "Need a specific report or a one-time clean-up? Tell us the job on your call and your account manager will set it up with you."
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Business owners, ecommerce stores and offices with more records than hours. For bookkeeping-specific entry such as invoices and reconciliations, see our bookkeeping VA."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What kinds of data can a VA enter?",
+      "a": "Customer records, inventory, sales figures, product data, documents and spreadsheets are typical. Tell us what you have on the call."
+    },
+    {
+      "q": "Can a data entry VA clean up an existing database?",
+      "a": "Yes. Database cleanup, updating records and fixing duplicates are common starting tasks."
+    },
+    {
+      "q": "Can my VA digitize paper documents?",
+      "a": "Yes. Your VA can convert and organize files into digital formats so they are easy to find."
+    },
+    {
+      "q": "How do I check accuracy?",
+      "a": "You get a weekly report of your VA's work and a named account manager you can contact if something is off. Replacements are free."
+    }
+  ]
+}

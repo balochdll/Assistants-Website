@@ -1,0 +1,51 @@
+{
+  "path": "/mercari-virtual-assistant-services/",
+  "title": "Mercari Virtual Assistant Services",
+  "description": "Hire a Mercari virtual assistant for listings, keywords, inventory, customer messages and shop reporting. Trained ecommerce VAs from $6.99/hr, 3-day trial.",
+  "h1": "Mercari Virtual Assistant Services",
+  "lede": "A dedicated, trained ecommerce VA handles your Mercari shop: listings, keywords, inventory and buyer questions. You keep your focus on finding stock that sells.",
+  "group": "reseller",
+  "role": "ecommerce",
+  "tasks": [
+    "Add new listings",
+    "Update existing listings",
+    "Keyword research for titles and tags",
+    "Track stock levels",
+    "Answer buyer questions",
+    "Process returns and exchanges",
+    "Shop performance reports"
+  ],
+  "sections": [
+    {
+      "h2": "What your Mercari VA does",
+      "list": [
+        "Listings: add new items, update products and keep your shop organized.",
+        "Findability: research keywords and use them in titles, tags and descriptions.",
+        "Inventory: monitor stock levels and coordinate with suppliers on restocking.",
+        "Shop appearance: keep the shop layout tidy and easy to browse.",
+        "Customer support: answer questions and deal with returns or exchanges.",
+        "Reporting: look at shop metrics to show what is selling and what is not."
+      ]
+    },
+    {
+      "h2": "Fits solo sellers and small teams",
+      "paras": [
+        "If listing and replying take most of your day, a VA who only does that work gives the hours back. You can start part-time, with at least 20 hours a week."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does a Mercari virtual assistant do?",
+      "a": "They help manage your Mercari shop: sourcing support, listing items, writing product descriptions, managing inventory and answering customer questions."
+    },
+    {
+      "q": "Can the VA write Mercari listings with good keywords?",
+      "a": "Yes. They research keywords and include them in titles, tags and descriptions so more buyers can find your items."
+    },
+    {
+      "q": "Do I have to give my Mercari login to the VA?",
+      "a": "That depends on the platform and on you. Ask your account manager about the setup options when you book the call. Sharing your main login is only ever your choice."
+    }
+  ]
+}

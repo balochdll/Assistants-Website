@@ -1,0 +1,61 @@
+{
+  "path": "/amazon-marketing-services/",
+  "title": "Amazon Marketing Services",
+  "description": "Amazon marketing support from a trained ecommerce VA: PPC campaign management, listing optimization, reviews and reporting. From $6.99/hr, 3-day trial.",
+  "h1": "Amazon Marketing Services",
+  "lede": "A dedicated, trained ecommerce VA supports your Amazon marketing day to day: product launches, PPC campaigns, listing optimization and review follow-up. You get a weekly report on the work done.",
+  "group": "amazon",
+  "role": "ecommerce",
+  "tasks": [
+    "Product launch support",
+    "PPC campaign setup",
+    "PPC campaign management",
+    "Keyword research",
+    "Listing optimization",
+    "Review and reputation monitoring",
+    "Performance reporting"
+  ],
+  "sections": [
+    {
+      "h2": "What your VA covers",
+      "list": [
+        "Product launches: pre-launch keyword research through post-launch optimization.",
+        "Amazon PPC: set up and manage campaigns, including bid management and monitoring performance.",
+        "Listing optimization: titles, descriptions, bullet points and backend search terms.",
+        "Competitor and keyword research.",
+        "Reviews and reputation: manage customer reviews and respond to negative feedback.",
+        "Reporting: sales and campaign performance."
+      ]
+    },
+    {
+      "h2": "Our process",
+      "list": [
+        "Learn your brand, products and customers.",
+        "Research the market and competitors.",
+        "Build a plan around your goals.",
+        "Set up listings and PPC campaigns.",
+        "Monitor and adjust over time.",
+        "Report on performance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How quickly will I see results?",
+      "a": "It depends on your category, competition and the scope of work. We do not promise sales or ROAS figures; your VA reports what changed each week."
+    },
+    {
+      "q": "What does Amazon PPC management include?",
+      "a": "Campaign setup, bid management, monitoring ad performance and adjusting campaigns as the numbers come in."
+    },
+    {
+      "q": "Who decides the ad budget?",
+      "a": "You do. Your ad spend goes to Amazon and is separate from the VA hours."
+    },
+    {
+      "q": "Is this a marketing agency?",
+      "a": "No. It is an ecommerce VA doing Amazon marketing support tasks for you. Wider marketing work, such as social media or content, is a separate marketing VA."
+    }
+  ],
+  "amazonLogin": true
+}

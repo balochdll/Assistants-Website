@@ -1,0 +1,80 @@
+{
+  "path": "/staff-augmentation-services/",
+  "title": "Staff Augmentation Services: Remote Tech Talent",
+  "description": "Staff augmentation services: add remote developers, QA, DevOps, data/AI, security, design and recruiters. Part- or full-time; rates quoted per role.",
+  "h1": "Staff augmentation services",
+  "lede": "Add remote professionals to your team across software development, QA, DevOps, data and AI, cybersecurity, design, project management and recruitment. Tell us the role and we match candidates, with rates quoted per role on a call.",
+  "group": "staff",
+  "tasks": [
+    "Software developers",
+    "QA and testing engineers",
+    "DevOps, cloud and infrastructure",
+    "Data, analytics and AI",
+    "Cybersecurity",
+    "UI/UX and graphic design",
+    "IT project management and business analysis",
+    "Recruitment and talent sourcing"
+  ],
+  "sections": [
+    {
+      "h2": "What is staff augmentation?",
+      "paras": [
+        "Staff augmentation adds outside professionals to your existing team for specific roles, projects or ongoing work. You keep day-to-day direction of the work, and Keach finds and matches the people instead of you running the whole recruitment process."
+      ]
+    },
+    {
+      "h2": "Roles you can add",
+      "list": [
+        "Software development: frontend, full-stack, Node.js, PHP, Laravel, WordPress, Shopify, Python, Django, .NET, Java, Angular, Vue.js, Flutter, React Native, Android and iOS",
+        "QA and testing: manual QA, QA automation, Selenium and API testers",
+        "DevOps and cloud: DevOps, AWS, Azure, Linux administration and database administration",
+        "Data and AI: data analysts, Power BI and SQL developers, data engineers, AI and machine learning engineers, LLM developers",
+        "Cybersecurity engineers",
+        "UI/UX, Figma and graphic designers",
+        "Project managers, Scrum masters and business analysts",
+        "IT and customer support, and virtual assistants",
+        "Digital marketing: SEO, PPC, Meta Ads, social media and email specialists",
+        "CRM, sales and lead generation, including GoHighLevel and SDRs",
+        "Recruiters and talent sourcers"
+      ]
+    },
+    {
+      "h2": "How it works",
+      "list": [
+        "Discovery call: your business, the role and how you want to work",
+        "Candidate matching on skills, experience, availability and role fit",
+        "Meet-and-greet with a candidate before you decide",
+        "Onboarding session covering responsibilities, tools and workflows",
+        "Your professional starts working with your team on the agreed scope and schedule"
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "paras": [
+        "Startups, small and mid-sized businesses, growing tech companies, digital agencies, ecommerce businesses, enterprise teams and companies with temporary projects. It helps when you have more work than your team can handle, or a skill gap you don't want to hire permanently for."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are staff augmentation services?",
+      "a": "They let you add external professionals to your existing team to cover skill gaps, increase capacity or support a project, as an alternative to hiring every position as a permanent in-house role."
+    },
+    {
+      "q": "Which positions can I fill?",
+      "a": "Software development, QA, DevOps and cloud, data and AI, cybersecurity, UI/UX design, project management, IT and customer support, digital marketing, CRM and sales, recruitment and virtual assistants. Availability depends on the role."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Rates are quoted per role on a call. Cost depends on the position, experience, hours, length of engagement and specialist skills, so technical roles are priced differently from standard virtual assistant roles."
+    },
+    {
+      "q": "What is the difference between staff augmentation and outsourcing?",
+      "a": "With staff augmentation, outside professionals join your team and you keep direct oversight of their work. Outsourcing transfers responsibility for a function, process or project to a provider."
+    },
+    {
+      "q": "Can I hire part-time or full-time?",
+      "a": "Both can be arranged depending on the role and candidate availability. Share your expected hours and workload on the discovery call."
+    }
+  ]
+}

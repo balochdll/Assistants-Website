@@ -1,0 +1,57 @@
+{
+  "path": "/etsy-virtual-assistant-services/",
+  "title": "Etsy Virtual Assistant Services",
+  "description": "Hire an Etsy virtual assistant for listings, Etsy SEO, inventory, orders and customer messages. Trained ecommerce VAs from $6.99/hr, with a 3-day trial.",
+  "h1": "Etsy Virtual Assistant Services",
+  "lede": "A dedicated, trained ecommerce VA runs the daily work of your Etsy shop: listings, keywords, orders and customer messages. You keep your time for making and designing.",
+  "group": "reseller",
+  "role": "ecommerce",
+  "tasks": [
+    "Create and update listings",
+    "Etsy keyword research",
+    "Title and tag optimization",
+    "Order management",
+    "Inventory monitoring",
+    "Customer messages and reviews",
+    "Storefront updates",
+    "Sales and product reports"
+  ],
+  "sections": [
+    {
+      "h2": "What your Etsy VA does",
+      "list": [
+        "Listings: create new listings, update existing ones and keep the shop organized.",
+        "Etsy SEO: keyword research, titles, tags and description improvements, plus category optimization.",
+        "Inventory: track stock, update quantities and coordinate with vendors.",
+        "Orders: manage orders day to day.",
+        "Customer support: reply to messages, handle returns or exchanges and manage reviews.",
+        "Storefront: layout, banners and shop updates.",
+        "Reporting: sales and product performance."
+      ]
+    },
+    {
+      "h2": "Existing and new listings",
+      "paras": [
+        "Your VA can improve what is already live: titles, tags, descriptions and product presentation. They can also write new listings from your photos and details, with keyword-focused titles, descriptions and tags."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Etsy VA optimize my existing listings?",
+      "a": "Yes. They can improve titles, tags, descriptions and keywords on listings that are already live."
+    },
+    {
+      "q": "Do you help with Etsy SEO and keyword research?",
+      "a": "Yes. Researching Etsy keywords and working them into titles, tags and descriptions is part of the job, along with competitor and category checks."
+    },
+    {
+      "q": "Can the VA handle customer messages?",
+      "a": "Yes. They answer messages, handle inquiries and basic issues, manage reviews and keep communication professional."
+    },
+    {
+      "q": "Do I have to give my Etsy login to the VA?",
+      "a": "That depends on the platform and on you. Ask your account manager about the setup options when you book the call. Sharing your main login is only ever your choice."
+    }
+  ]
+}

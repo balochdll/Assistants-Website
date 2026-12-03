@@ -1,0 +1,72 @@
+{
+  "path": "/content-writing-virtual-assistant/",
+  "title": "Content Writing Virtual Assistant, from $6.99/hr",
+  "description": "Content writing virtual assistant from $6.99/hr. Blog posts, website copy, newsletters and product descriptions written to your brand voice. Month-to-month.",
+  "h1": "Content writing virtual assistant",
+  "lede": "A trained remote writer for your blog posts, website copy, newsletters and product descriptions, matched to your brand's tone. Your VA works your US business hours, from $6.99/hr, with no long-term contract.",
+  "group": "marketing",
+  "role": "marketing",
+  "tasks": [
+    "Blog posts",
+    "Website copy",
+    "Social media posts",
+    "Email newsletters",
+    "E-books and whitepapers",
+    "Case studies and press releases",
+    "Product descriptions"
+  ],
+  "sections": [
+    {
+      "h2": "What your content writing VA writes",
+      "paras": [
+        "Share your tone, audience and any SEO requirements, and your VA writes to them."
+      ],
+      "list": [
+        "Blog posts: researched, written and optimized with keywords",
+        "Website content: homepage, product pages, about pages and more",
+        "Social media posts for LinkedIn, Instagram, Facebook and Twitter",
+        "Email newsletters for updates, new products and company news",
+        "E-books and whitepapers, formatted for search with internal links",
+        "Case studies and press releases",
+        "Product descriptions for ecommerce stores"
+      ]
+    },
+    {
+      "h2": "Writing VA or a full-time writer",
+      "list": [
+        "Cost: no salary, benefits or office space to cover",
+        "Scale: more hours when you are busy, fewer when you are not",
+        "Niche: VAs with writing experience in industries like ecommerce and tech",
+        "Contract: month-to-month with one month's notice"
+      ]
+    },
+    {
+      "h2": "Quality and communication",
+      "paras": [
+        "Writers are tested on English, both spoken and written, and on writing samples. You work with your VA over email, Slack or project tools you already use, get a weekly report and a named account manager, and can ask for a free replacement if the fit is wrong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What can a content writing VA handle?",
+      "a": "Blog posts, website copy, social media updates, email newsletters, e-books, whitepapers, case studies, press releases and product descriptions."
+    },
+    {
+      "q": "How do you check writing quality and English fluency?",
+      "a": "Every VA is background-checked, college-educated and tested on English, with writing samples for writers. Keach trains each VA before placement."
+    },
+    {
+      "q": "Can my writer work in my time zone?",
+      "a": "Yes. Your VA works your US business hours and can collaborate live on Slack, Zoom or Teams."
+    },
+    {
+      "q": "How do I get the best results from my writer?",
+      "a": "Be clear about the type of content, deadlines, length, tone and SEO requirements at the start, and keep a regular check-in. Your account manager can help set this up."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "From $6.99/hr. The rate depends on the role and hours, and you get an exact quote before you start. No onboarding fee and no monthly platform fee; a 3-day trial is available, subject to role and availability."
+    }
+  ]
+}

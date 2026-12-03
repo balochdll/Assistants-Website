@@ -1,0 +1,22 @@
+/* Hubs, service pages and breadcrumbs (kept apart from globals.css). */
+.crumbs { padding-top: 20px; font-size: 15px; }
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; color: var(--ink-2); }
+.crumbs li + li::before { content: "/"; margin-right: 6px; color: var(--own-line); }
+.crumbs a { color: var(--ink-2); }
+.crumbs + .page-hero { padding-top: clamp(20px, 3vw, 40px); }
+.svc + .svc { margin-top: 40px; }
+.svc-h { font-size: 15px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 8px; }
+.svc ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--grid); }
+.svc li a { display: grid; grid-template-columns: minmax(180px, 260px) 1fr 24px; gap: 8px 24px; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--grid); text-decoration: none; color: var(--navy); }
+.svc li a:hover { background: var(--mist); }
+.svc li a:hover strong { color: var(--link); }
+.svc strong { font-size: 19px; }
+.svc span { color: var(--ink-2); }
+.svc .icon { color: var(--link); }
+.tasks { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tasks li { background: var(--block); color: #fff; border-radius: 6px; padding: 10px 14px; font-weight: 700; font-size: 16px; }
+@media (max-width: 760px) {
+  .svc li a { grid-template-columns: 1fr 24px; }
+  .svc li a span { grid-column: 1; }
+  .svc li a .icon { grid-row: 1; grid-column: 2; }
+}

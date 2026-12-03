@@ -1,0 +1,75 @@
+{
+  "path": "/virtual-bookkeeping-assistant-services/",
+  "title": "Virtual Bookkeeping Assistant Services",
+  "description": "Hire a virtual bookkeeping assistant for payables, receivables, reconciliations and reports. Trained VA, month-to-month, from $6.99/hr. 3-day trial available.",
+  "h1": "Virtual Bookkeeping Assistant Services",
+  "lede": "A bookkeeping VA keeps your invoices, bills, reconciliations and reports up to date so you are not catching up at month end. Your VA is trained in bookkeeping, works your US business hours and reports to a named account manager at Keach.",
+  "group": "business",
+  "role": "bookkeeping",
+  "tasks": [
+    "Accounts payable and receivable",
+    "Invoicing and expense tracking",
+    "Bank and card reconciliations",
+    "Payroll data entry",
+    "Financial reports",
+    "QuickBooks and cloud accounting entry",
+    "Organizing records for your accountant",
+    "Catching up on overdue books"
+  ],
+  "sections": [
+    {
+      "h2": "What a bookkeeping VA does",
+      "paras": [
+        "Your VA handles the day-to-day numbers: recording transactions, sending invoices, tracking bills and expenses, and reconciling accounts."
+      ],
+      "list": [
+        "Accounts payable and receivable",
+        "Invoicing and expense tracking",
+        "Reconciliations and financial reports",
+        "Payroll entry and support",
+        "Budget and forecast spreadsheets",
+        "Entry in QuickBooks and other cloud accounting tools"
+      ]
+    },
+    {
+      "h2": "Support for accountants and CPA firms",
+      "paras": [
+        "If you work with an accountant, your VA can keep records clean and organized so tax preparation starts from tidy books. They can also help with catch-up work when reports are overdue."
+      ]
+    },
+    {
+      "h2": "Who it suits",
+      "list": [
+        "Small business owners and startups",
+        "Ecommerce stores with high transaction volume",
+        "CPA and accounting firms that need extra hands",
+        "Remote teams working across locations"
+      ],
+      "paras": [
+        "A bookkeeping VA does bookkeeping and accounting support tasks. For tax advice or licensed accounting work, you still need your own accountant."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a bookkeeping VA the same as an accountant?",
+      "a": "No. Your VA does bookkeeping and accounting support: entering and organizing transactions, reconciling accounts and preparing reports. They do not give tax advice or act as a licensed accountant."
+    },
+    {
+      "q": "Which accounting software can the VA use?",
+      "a": "QuickBooks and other cloud accounting tools are part of the work. Tell us which software you use when you book your call and we will match you with a VA who fits."
+    },
+    {
+      "q": "Can my VA catch up on months of messy books?",
+      "a": "Yes, catch-up and clean-up work is a common starting task. Share what you have on the call and your account manager will scope it with you."
+    },
+    {
+      "q": "Do you also offer an accounting virtual assistant?",
+      "a": "Yes, it is the same service. Our accounting and bookkeeping support are now on this page, and the work covers bookkeeping and accounting support tasks."
+    },
+    {
+      "q": "How is my financial data kept safe?",
+      "a": "Every VA is background-checked and trained before placement. You decide which accounts and software your VA can access, and you can change that at any time."
+    }
+  ]
+}
